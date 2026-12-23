@@ -237,6 +237,9 @@ h3 { font-size: 19px; margin: 28px 0 6px; }
 
 .form input[type="text"],
 .form input[type="email"],
+.form input[type="tel"],
+.form input[type="date"],
+.form select,
 .form textarea {
   width: 100%;
   padding: 11px 13px;
@@ -247,6 +250,7 @@ h3 { font-size: 19px; margin: 28px 0 6px; }
   border-radius: 0;
 }
 .form input:focus,
+.form select:focus,
 .form textarea:focus {
   outline: none;
   border-color: var(--sky-deep);
@@ -262,6 +266,122 @@ h3 { font-size: 19px; margin: 28px 0 6px; }
   left: -9999px;
   width: 1px; height: 1px;
   opacity: 0;
+}
+
+/* ---------- Application form ----------
+   Used only by apply.html. The contact form keeps the plain single-column
+   look above; this one is sectioned, numbered, and puts the short numeric
+   answers side by side so a long form does not read as an endless list. */
+
+.form--application { max-width: none; }
+
+.form--application fieldset {
+  margin: 44px 0 0;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 2px solid var(--ink);
+}
+.form--application fieldset:first-of-type { margin-top: 24px; }
+.form--application fieldset::after { content: ""; display: block; clear: both; }
+/* Only the element right after the legend needs to clear it; everything after
+   that stacks normally and keeps its own margins. Clearance swallows a top
+   margin, so this one gets padding instead. */
+.form--application legend + * { clear: both; padding-top: 12px; }
+.form--application legend + .section-note { padding-top: 4px; }
+
+.form--application legend {
+  /* A legend normally straddles the fieldset's top border, which would strike a
+     line through the heading. Floating it puts it in normal flow, below the rule. */
+  float: left;
+  width: 100%;
+  padding: 0 0 6px;
+  font-family: var(--serif);
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.form--application legend .step {
+  display: block;
+  margin-bottom: 3px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--sky-deep);
+}
+
+.form--application .section-note {
+  margin: 10px 0 0;
+  color: var(--ink-soft);
+}
+
+/* Short answers sit in columns; they collapse to one on a phone. */
+.form__row { display: grid; gap: 0 22px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.form__row--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.form__row .f { min-width: 0; }
+
+@media (max-width: 640px) {
+  .form__row,
+  .form__row--three { grid-template-columns: 1fr; }
+}
+
+/* Two kinds of label. A short field name keeps the small-caps look of the
+   contact form (TOTAL TIME, EMAIL). A question written as a sentence is set
+   in sentence case — a three-line question in capitals is unreadable. */
+.form .q,
+.form label.ask {
+  display: block;
+  margin: 24px 0 5px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.form label .opt,
+.form .q .opt {
+  font-weight: 400;
+  font-size: 13px;
+  font-style: italic;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.form .hint {
+  display: block;
+  margin: 7px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+/* Choices read as boxes you tick rather than a stacked list of checkboxes. */
+.form .choices { display: flex; flex-wrap: wrap; gap: 9px; margin: 9px 0 2px; }
+.form .choices--stack { display: block; }
+.form .choices--stack .choice { display: flex; margin: 0 0 9px; }
+
+.form .choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  padding: 9px 15px;
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  cursor: pointer;
+}
+.form .choice input { margin: 0; accent-color: var(--sky-deep); }
+.form .choice:hover { border-color: var(--sky-deep); }
+.form .choice:has(input:checked) {
+  background: var(--paper-alt);
+  border-color: var(--sky-deep);
+  box-shadow: inset 0 0 0 1px var(--sky-deep);
 }
 
 /* ---------- Video ---------- */

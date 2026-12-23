@@ -20,18 +20,19 @@ WHAT TO LOOK AT
 Home          Overview of the club
 About         The airplane, the panel, the field, how the club runs
 Join          Costs, experience required, checkout
+Apply         Membership application form (linked from Join, not in the menu)
 Photographs   The photo gallery
 Video         Empty for now — waiting on footage
 Contact       Inquiry form and directions
 
-"For Members" in the menu is a link out to AircraftClubs, the scheduling
+"For Members" in the menu is a link out to Flight Circle, the scheduling
 system, so it will leave the site.
 
 
 NOTES
 -----
-- The contact form is live and really does send email, so please don't
-  submit it as a test.
+- The contact form and the application form are both live and really do
+  send email, so please don't submit either one as a test.
 - The Video page is deliberately empty.
 - This is a draft. Comments on wording, missing information and anything
   that reads wrong to a pilot are all welcome.

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership Application — Scottsdale Flying Club, Phoenix Deer Valley (KDVT)</title>
+<meta name="description" content="Apply for the Scottsdale Flying Club waiting list. Tell us about your flying, your hours in complex airplanes, and how you would use the Arrow.">
+<link rel="canonical" href="https://scottsdaleflyingclub.org/apply.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scottsdale Flying Club">
+<meta property="og:title" content="Membership Application — Scottsdale Flying Club">
+<meta property="og:description" content="Apply for the Scottsdale Flying Club waiting list. Tell us about your flying, your hours in complex airplanes, and how you would use the Arrow.">
+<meta property="og:url" content="https://scottsdaleflyingclub.org/apply.html">
+<meta property="og:image" content="https://scottsdaleflyingclub.org/images/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="N414WM, the club's Piper Arrow III, parked on the ramp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon-180.png" sizes="180x180">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+
+<header class="masthead">
+  <a class="masthead__logo" href="index.html">
+    <img src="images/logo.png" alt="Scottsdale Flying Club" width="400" height="216">
+  </a>
+  <nav class="nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="join.html" aria-current="page">Join</a></li>
+      <li><a href="photographs.html">Photographs</a></li>
+      <li><a href="video.html">Video</a></li>
+      <li><a href="https://www.flightcircle.com/" target="_blank" rel="noopener">For Members</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero banner">
+  <div class="hero__inner">
+    <h1 class="wordmark">Membership Application</h1>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <p class="lede">This puts you on the club's waiting list. It asks a lot of questions,
+  on purpose — fifteen pilots share one airplane here, so we would rather get to know a
+  pilot properly than move quickly.</p>
+
+  <div class="callout">
+    <p><strong>Before you start:</strong> every question is required unless it says
+    <em>optional</em>, and the whole thing takes about ten minutes. Have your logbook
+    totals to hand. If you are not sure of a number, give your best estimate and say so
+    in the comments at the end. Nothing here is a test — we check the
+    <a href="join.html">insurance minimums</a> with you later, not against this form.</p>
+  </div>
+
+  <!-- ============================================================
+       Posts to Web3Forms, which emails each application to the same
+       mailbox as the contact form — they share the access key below.
+       The two are told apart by the "subject" field.
+
+       The access key is not a secret; it only says where to deliver.
+
+       Field names are short and readable on purpose. They arrive as the
+       labels in the email, and they are the column headings we will need
+       when applications start going to the waiting-list spreadsheet.
+       Rename one here and the spreadsheet column has to be renamed too.
+
+       After sending, applicants land on applied.html — that is the
+       "redirect" field.
+       ============================================================ -->
+  <form class="form form--application" action="https://api.web3forms.com/submit" method="POST">
+
+    <input type="hidden" name="access_key" value="453d9f1d-faff-4b5e-bff4-c1dc7831d5f7">
+    <input type="hidden" name="subject" value="Membership application from the Scottsdale Flying Club website">
+    <input type="hidden" name="from_name" value="Scottsdale Flying Club website">
+    <input type="hidden" name="redirect" value="https://scottsdaleflyingclub.org/applied.html">
+
+    <!-- Spam trap. People never see it; bots fill it in and get rejected. -->
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+    <fieldset>
+      <legend><span class="step">Section 1</span>Who You Are</legend>
+
+      <div class="form__row">
+        <div class="f">
+          <label for="f-first">First name</label>
+          <input id="f-first" name="First name" type="text" autocomplete="given-name" required>
+        </div>
+        <div class="f">
+          <label for="f-last">Last name</label>
+          <input id="f-last" name="Last name" type="text" autocomplete="family-name" required>
+        </div>
+      </div>
+
+      <div class="form__row">
+        <div class="f">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="f">
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="Phone" type="tel" autocomplete="tel" required>
+          <span class="hint">Our president, John C, likes to call applicants and talk the
+          club through.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="step">Section 2</span>Your Certificates</legend>
+      <p class="section-note">Our insurance needs a private certificate or higher, so this
+      is where we start.</p>
+
+      <div class="form__row">
+        <div class="f">
+          <label for="f-cert">Certificate held</label>
+          <select id="f-cert" name="Certificate" required>
+            <option value="">Choose one</option>
+            <option>Private</option>
+            <option>Commercial</option>
+            <option>Airline Transport</option>
+            <option>Other — explained in the comments</option>
+          </select>
+        </div>
+        <div class="f">
+          <label for="f-cert-year">Year you earned it</label>
+          <input id="f-cert-year" name="Certificate year" type="text" inputmode="numeric" placeholder="e.g. 2014" required>
+        </div>
+      </div>
+
+      <div class="form__row">
+        <div class="f">
+          <label for="f-medical">Last medical issued</label>
+          <input id="f-medical" name="Medical date" type="text" placeholder="e.g. 03/2026, or BasicMed 06/2025" required>
+        </div>
+        <div class="f">
+          <label for="f-bfr">Last flight review completed</label>
+          <input id="f-bfr" name="Flight review date" type="text" placeholder="e.g. 11/2025" required>
+        </div>
+      </div>
+
+      <div role="group" aria-labelledby="q-ratings">
+        <span class="q" id="q-ratings">Ratings and endorsements <span class="opt">(tick any you hold)</span></span>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="Instrument"> Instrument</label>
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="Multi-engine"> Multi-engine</label>
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="Complex endorsement"> Complex endorsement</label>
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="High performance endorsement"> High performance endorsement</label>
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="Tailwheel endorsement"> Tailwheel endorsement</label>
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="CFI"> CFI</label>
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="CFII"> CFII</label>
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="MEI"> MEI</label>
+          <label class="choice"><input type="checkbox" name="Ratings and endorsements" value="A&amp;P mechanic"> A&amp;P mechanic</label>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="step">Section 3</span>Your Hours</legend>
+      <p class="section-note">Round to the nearest hour. The last two matter most to us:
+      our policy asks for ten hours in complex airplanes and five in the Arrow, and if you
+      do not have them, dual with one of our instructors covers it.</p>
+
+      <div class="form__row form__row--three">
+        <div class="f">
+          <label for="f-total">Total time</label>
+          <input id="f-total" name="Total time" type="text" inputmode="decimal" required>
+        </div>
+        <div class="f">
+          <label for="f-pic">Pilot-in-command</label>
+          <input id="f-pic" name="PIC time" type="text" inputmode="decimal" required>
+        </div>
+        <div class="f">
+          <label for="f-recent">Last 12 months</label>
+          <input id="f-recent" name="Hours last 12 months" type="text" inputmode="decimal" required>
+        </div>
+        <div class="f">
+          <label for="f-night">Night</label>
+          <input id="f-night" name="Night time" type="text" inputmode="decimal" required>
+        </div>
+        <div class="f">
+          <label for="f-xc">Cross-country</label>
+          <input id="f-xc" name="Cross country time" type="text" inputmode="decimal" required>
+        </div>
+        <div class="f">
+          <label for="f-ifr">Actual or simulated instrument <span class="opt">(optional)</span></label>
+          <input id="f-ifr" name="Instrument time" type="text" inputmode="decimal">
+        </div>
+        <div class="f">
+          <label for="f-complex">Single-engine complex</label>
+          <input id="f-complex" name="Complex time" type="text" inputmode="decimal" required>
+        </div>
+        <div class="f">
+          <label for="f-arrow">Piper Arrow (PA-28R)</label>
+          <input id="f-arrow" name="Arrow time" type="text" inputmode="decimal" required>
+          <span class="hint">Enter 0 if you have none. It is common, and not a problem.</span>
+        </div>
+      </div>
+
+      <label for="f-types">Types you have flown</label>
+      <input id="f-types" name="Types flown" type="text" placeholder="e.g. C172, PA-28-181, Bonanza A36" required>
+
+      <div role="group" aria-labelledby="q-mountain">
+        <span class="q" id="q-mountain">Do you have mountain flying experience?</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="Mountain flying" value="Yes" required> Yes</label>
+          <label class="choice"><input type="radio" name="Mountain flying" value="No" required> No</label>
+        </div>
+        <span class="hint">High density altitude and mountain passes come with flying out
+        of Phoenix. We are glad to help a pilot get comfortable with both.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="step">Section 4</span>Your Record</legend>
+      <p class="section-note">A yes to either of these does not rule you out. Leaving it
+      out and having us find it later does.</p>
+
+      <div role="group" aria-labelledby="q-checkride">
+        <span class="q" id="q-checkride">Have you ever failed a checkride, for any certificate or rating?</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="Checkride failures" value="Yes" required> Yes</label>
+          <label class="choice"><input type="radio" name="Checkride failures" value="No" required> No</label>
+        </div>
+      </div>
+
+      <label class="ask" for="f-checkride-n">If yes, how many times, and what for? <span class="opt">(optional)</span></label>
+      <input id="f-checkride-n" name="Checkride failure detail" type="text">
+
+      <div role="group" aria-labelledby="q-action">
+        <span class="q" id="q-action">Has your pilot or medical certificate ever been revoked or suspended?</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="Certificate action" value="Yes" required> Yes</label>
+          <label class="choice"><input type="radio" name="Certificate action" value="No" required> No</label>
+        </div>
+      </div>
+
+      <label class="ask" for="f-action-detail">If yes, tell us briefly what happened <span class="opt">(optional)</span></label>
+      <textarea id="f-action-detail" name="Certificate action detail" rows="3"></textarea>
+
+      <div role="group" aria-labelledby="q-accident">
+        <span class="q" id="q-accident">Have you been involved in an accident or incident as pilot in command?</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="Accident or incident" value="Yes" required> Yes</label>
+          <label class="choice"><input type="radio" name="Accident or incident" value="No" required> No</label>
+        </div>
+      </div>
+
+      <label class="ask" for="f-accident-detail">If yes, tell us briefly what happened <span class="opt">(optional)</span></label>
+      <textarea id="f-accident-detail" name="Accident or incident detail" rows="3"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="step">Section 5</span>How You Would Fly It</legend>
+      <p class="section-note">We want the airplane flying. Honest answers here help us
+      see how your flying would fit alongside fourteen other members.</p>
+
+      <div class="form__row">
+        <div class="f">
+          <label for="f-hpm">Hours a month you expect to fly</label>
+          <input id="f-hpm" name="Hours per month" type="text" inputmode="decimal" required>
+        </div>
+        <div class="f">
+          <label for="f-when">When you would fly most</label>
+          <input id="f-when" name="When flying" type="text" placeholder="e.g. weekday mornings, or weekends" required>
+        </div>
+      </div>
+
+      <label class="ask" for="f-overnight">Would you take the airplane away overnight, and how often?</label>
+      <input id="f-overnight" name="Overnight trips" type="text" required>
+      <span class="hint">Longer trips are normal here rather than exceptional, so a yes is
+      welcome. Members fly the Arrow to Northern California, Nebraska, Kansas and
+      Michigan.</span>
+
+      <div role="group" aria-labelledby="q-mexico">
+        <span class="q" id="q-mexico">Do you want to fly the airplane into Mexico?</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="Mexico" value="Yes" required> Yes</label>
+          <label class="choice"><input type="radio" name="Mexico" value="No" required> No</label>
+          <label class="choice"><input type="radio" name="Mexico" value="Maybe one day" required> Maybe one day</label>
+        </div>
+        <span class="hint">Mexico trips are permitted. We ask because of the paperwork
+        and insurance that go with them.</span>
+      </div>
+
+      <div role="group" aria-labelledby="q-business">
+        <span class="q" id="q-business">Would you use the airplane for occasional business flying?</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="Business use" value="Yes" required> Yes</label>
+          <label class="choice"><input type="radio" name="Business use" value="No" required> No</label>
+        </div>
+      </div>
+
+      <label class="ask" for="f-business-hpm">If yes, roughly how many hours a month? <span class="opt">(optional)</span></label>
+      <input id="f-business-hpm" name="Business hours per month" type="text" inputmode="decimal">
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="step">Section 6</span>Taking Part</legend>
+      <p class="section-note">The club belongs to the people flying the airplane, and it is
+      run that way. Everybody does something.</p>
+
+      <div role="group" aria-labelledby="q-help">
+        <span class="q" id="q-help">Where might you pitch in? <span class="opt">(tick any that appeal)</span></span>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="Helping out" value="Serving as an officer or board member"> Officer or board member</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Helping with maintenance"> Helping with maintenance</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Washing the airplane"> Washing the airplane</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Cleaning and organizing the hangar"> Cleaning the hangar</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Buying supplies"> Buying supplies</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Instruction or currency flights (CFIs)"> Instruction or currency flights</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Showing the airplane to prospective members"> Showing the airplane to visitors</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Organizing trips or club events"> Organizing trips or events</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Website, finances or other admin"> Website, finances or admin</label>
+          <label class="choice"><input type="checkbox" name="Helping out" value="Something else — described below"> Something else</label>
+        </div>
+      </div>
+
+      <div role="group" aria-labelledby="q-meetings">
+        <span class="q" id="q-meetings">Our meetings are monthly on Zoom, with in-person gatherings now and then. How many of the twelve would you expect to make?</span>
+        <div class="choices choices--stack">
+          <label class="choice"><input type="radio" name="Meeting attendance" value="Most of them — 10 to 12" required> Most of them — 10 to 12</label>
+          <label class="choice"><input type="radio" name="Meeting attendance" value="Often — 7 to 9" required> Often — 7 to 9</label>
+          <label class="choice"><input type="radio" name="Meeting attendance" value="About half — 4 to 6" required> About half — 4 to 6</label>
+          <label class="choice"><input type="radio" name="Meeting attendance" value="A few — 1 to 3" required> A few — 1 to 3</label>
+        </div>
+      </div>
+
+      <label class="ask" for="f-assessment">From time to time the club asks members for a one-time
+      contribution toward an upgrade, or toward work beyond ordinary maintenance. Members
+      vote on anything of that kind before it goes ahead. How do you feel about that?</label>
+      <textarea id="f-assessment" name="Special assessments" rows="3" required></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="step">Section 7</span>A Little More About You</legend>
+
+      <label for="f-address">Address <span class="opt">(city and state is enough if you prefer)</span></label>
+      <textarea id="f-address" name="Address" rows="3" required></textarea>
+
+      <div class="form__row">
+        <div class="f">
+          <label for="f-occupation">Occupation</label>
+          <input id="f-occupation" name="Occupation" type="text" required>
+        </div>
+        <div class="f">
+          <label for="f-clubs">Flying clubs you have belonged to <span class="opt">(optional)</span></label>
+          <input id="f-clubs" name="Previous clubs" type="text">
+        </div>
+      </div>
+
+      <div role="group" aria-labelledby="q-orgs">
+        <span class="q" id="q-orgs">Are you a member of any of these? <span class="opt">(optional)</span></span>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="Memberships" value="AOPA"> AOPA</label>
+          <label class="choice"><input type="checkbox" name="Memberships" value="EAA"> EAA</label>
+          <label class="choice"><input type="checkbox" name="Memberships" value="Arizona Pilots Association"> Arizona Pilots Association</label>
+        </div>
+      </div>
+
+      <label class="ask" for="f-found">How did you come across the club, and what draws you to it?</label>
+      <textarea id="f-found" name="How you found us" rows="4" required></textarea>
+
+      <label class="ask" for="f-comments">Anything else you want us to know, or anything you want to ask <span class="opt">(optional)</span></label>
+      <textarea id="f-comments" name="Comments" rows="4"></textarea>
+    </fieldset>
+
+    <button class="btn" type="submit">Send application</button>
+
+  </form>
+
+  <hr class="rule">
+
+  <p>Would you rather talk first? Our president is happy to take a call before you fill
+  any of this in — <a href="contact.html">send a note with your phone number</a> and he
+  will get back to you.</p>
+
+</main>
+
+<footer class="footer">
+  <p>Scottsdale Flying Club &middot; Phoenix Deer Valley Airport (KDVT) &middot; Phoenix, Arizona</p>
+  <p><a href="contact.html">Contact</a> &middot; <a href="https://www.flightcircle.com/" target="_blank" rel="noopener">Member Login</a></p>
+  <p>&copy; 2026 Scottsdale Flying Club. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
