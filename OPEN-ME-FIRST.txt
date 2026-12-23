@@ -22,7 +22,7 @@ About         The airplane, the panel, the field, how the club runs
 Join          Costs, experience required, checkout
 Photographs   The photo gallery
 Video         Empty for now — waiting on footage
-Contact       Enquiry form and directions
+Contact       Inquiry form and directions
 
 "For Members" in the menu is a link out to AircraftClubs, the scheduling
 system, so it will leave the site.
