@@ -126,8 +126,8 @@
 
       <div class="form__row">
         <div class="f">
-          <label for="f-cert">Certificate held</label>
-          <select id="f-cert" name="Certificate" required>
+          <label for="f-cert">Highest certificate held</label>
+          <select id="f-cert" name="Highest certificate" required>
             <option value="">Choose one</option>
             <option>Private</option>
             <option>Commercial</option>
@@ -226,8 +226,8 @@
 
     <fieldset>
       <legend><span class="step">Section 4</span>Your Record</legend>
-      <p class="section-note">A yes to either of these does not rule you out. Leaving it
-      out and having us find it later does.</p>
+      <p class="section-note">A yes to any of these does not rule you out. Leaving it out
+      and having us find it later does.</p>
 
       <div role="group" aria-labelledby="q-checkride">
         <span class="q" id="q-checkride">Have you ever failed a checkride, for any certificate or rating?</span>
@@ -261,6 +261,10 @@
 
       <label class="ask" for="f-accident-detail">If yes, tell us briefly what happened <span class="opt">(optional)</span></label>
       <textarea id="f-accident-detail" name="Accident or incident detail" rows="3"></textarea>
+
+      <label for="f-clubs">Flying clubs you have belonged to</label>
+      <input id="f-clubs" name="Previous clubs" type="text" required>
+      <span class="hint">Name them, or put "none" if this would be your first.</span>
     </fieldset>
 
     <fieldset>
@@ -282,8 +286,8 @@
       <label class="ask" for="f-overnight">Would you take the airplane away overnight, and how often?</label>
       <input id="f-overnight" name="Overnight trips" type="text" required>
       <span class="hint">Longer trips are normal here rather than exceptional, so a yes is
-      welcome. Members fly the Arrow to Northern California, Nebraska, Kansas and
-      Michigan.</span>
+      welcome. Members fly the Arrow to Northern California, Nebraska, Kansas,
+      Michigan and other distant destinations.</span>
 
       <div role="group" aria-labelledby="q-mexico">
         <span class="q" id="q-mexico">Do you want to fly the airplane into Mexico?</span>
@@ -311,10 +315,10 @@
     <fieldset>
       <legend><span class="step">Section 6</span>Taking Part</legend>
       <p class="section-note">The club belongs to the people flying the airplane, and it is
-      run that way. Everybody does something.</p>
+      run that way. Most of our members are involved in some way.</p>
 
       <div role="group" aria-labelledby="q-help">
-        <span class="q" id="q-help">Where might you pitch in? <span class="opt">(tick any that appeal)</span></span>
+        <span class="q" id="q-help">Do any of these areas interest you? <span class="opt">(tick any that do)</span></span>
         <div class="choices">
           <label class="choice"><input type="checkbox" name="Helping out" value="Serving as an officer or board member"> Officer or board member</label>
           <label class="choice"><input type="checkbox" name="Helping out" value="Helping with maintenance"> Helping with maintenance</label>
@@ -349,28 +353,11 @@
     <fieldset>
       <legend><span class="step">Section 7</span>A Little More About You</legend>
 
-      <label for="f-address">Address <span class="opt">(city and state is enough if you prefer)</span></label>
+      <label for="f-address">Address</label>
       <textarea id="f-address" name="Address" rows="3" required></textarea>
 
-      <div class="form__row">
-        <div class="f">
-          <label for="f-occupation">Occupation</label>
-          <input id="f-occupation" name="Occupation" type="text" required>
-        </div>
-        <div class="f">
-          <label for="f-clubs">Flying clubs you have belonged to <span class="opt">(optional)</span></label>
-          <input id="f-clubs" name="Previous clubs" type="text">
-        </div>
-      </div>
-
-      <div role="group" aria-labelledby="q-orgs">
-        <span class="q" id="q-orgs">Are you a member of any of these? <span class="opt">(optional)</span></span>
-        <div class="choices">
-          <label class="choice"><input type="checkbox" name="Memberships" value="AOPA"> AOPA</label>
-          <label class="choice"><input type="checkbox" name="Memberships" value="EAA"> EAA</label>
-          <label class="choice"><input type="checkbox" name="Memberships" value="Arizona Pilots Association"> Arizona Pilots Association</label>
-        </div>
-      </div>
+      <label for="f-occupation">Occupation</label>
+      <input id="f-occupation" name="Occupation" type="text" required>
 
       <label class="ask" for="f-found">How did you come across the club, and what draws you to it?</label>
       <textarea id="f-found" name="How you found us" rows="4" required></textarea>
