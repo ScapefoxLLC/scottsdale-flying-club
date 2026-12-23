@@ -20,6 +20,9 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon-180.png" sizes="180x180">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Adds a row to the club's waiting-list sheet on submit. The form works
+     without it: the Web3Forms email is the record, this is the convenience. -->
+<script src="js/waitlist.js" defer></script>
 </head>
 <body>
 
@@ -178,35 +181,35 @@
       <div class="form__row form__row--three">
         <div class="f">
           <label for="f-total">Total time</label>
-          <input id="f-total" name="Total time" type="text" inputmode="decimal" required>
+          <input id="f-total" name="Total time" type="text" inputmode="decimal" required pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
         </div>
         <div class="f">
           <label for="f-pic">Pilot-in-command</label>
-          <input id="f-pic" name="PIC time" type="text" inputmode="decimal" required>
+          <input id="f-pic" name="PIC time" type="text" inputmode="decimal" required pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
         </div>
         <div class="f">
           <label for="f-recent">Last 12 months</label>
-          <input id="f-recent" name="Hours last 12 months" type="text" inputmode="decimal" required>
+          <input id="f-recent" name="Hours last 12 months" type="text" inputmode="decimal" required pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
         </div>
         <div class="f">
           <label for="f-night">Night</label>
-          <input id="f-night" name="Night time" type="text" inputmode="decimal" required>
+          <input id="f-night" name="Night time" type="text" inputmode="decimal" required pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
         </div>
         <div class="f">
           <label for="f-xc">Cross-country</label>
-          <input id="f-xc" name="Cross country time" type="text" inputmode="decimal" required>
+          <input id="f-xc" name="Cross country time" type="text" inputmode="decimal" required pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
         </div>
         <div class="f">
           <label for="f-ifr">Actual or simulated instrument <span class="opt">(optional)</span></label>
-          <input id="f-ifr" name="Instrument time" type="text" inputmode="decimal">
+          <input id="f-ifr" name="Instrument time" type="text" inputmode="decimal" pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
         </div>
         <div class="f">
           <label for="f-complex">Single-engine complex</label>
-          <input id="f-complex" name="Complex time" type="text" inputmode="decimal" required>
+          <input id="f-complex" name="Complex time" type="text" inputmode="decimal" required pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
         </div>
         <div class="f">
           <label for="f-arrow">Piper Arrow (PA-28R)</label>
-          <input id="f-arrow" name="Arrow time" type="text" inputmode="decimal" required>
+          <input id="f-arrow" name="Arrow time" type="text" inputmode="decimal" required pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
           <span class="hint">Enter 0 if you have none. It is common, and not a problem.</span>
         </div>
       </div>
@@ -276,7 +279,7 @@
       <div class="form__row">
         <div class="f">
           <label for="f-hpm">Hours a month you expect to fly</label>
-          <input id="f-hpm" name="Hours per month" type="text" inputmode="decimal" required>
+          <input id="f-hpm" name="Hours per month" type="text" inputmode="decimal" required pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
         </div>
         <div class="f">
           <label for="f-when">When you would fly most</label>
@@ -310,7 +313,7 @@
       </div>
 
       <label class="ask" for="f-business-hpm">If yes, roughly how many hours a month? <span class="opt">(optional)</span></label>
-      <input id="f-business-hpm" name="Business hours per month" type="text" inputmode="decimal">
+      <input id="f-business-hpm" name="Business hours per month" type="text" inputmode="decimal" pattern="[0-9]*\.?[0-9]+" title="Numbers only — for example 450 or 412.5">
     </fieldset>
 
     <fieldset>
