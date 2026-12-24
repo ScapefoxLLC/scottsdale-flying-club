@@ -120,6 +120,16 @@
       payload[EXTRA[field]] = cut(one(fd, field), 5000);
     });
 
+    /* Hours and counts want to be numbers in the sheet, not text: these are
+       the columns the club sorts and filters on, and a text "888" will not
+       sort against a numeric 900. A blank stays blank — an unanswered
+       optional field is not a claim of zero hours. */
+    ["hoursLast12Months", "nightTime", "crossCountryTime", "instrumentTime",
+     "arrowTime", "hoursPerMonth", "businessHoursPerMonth"
+    ].forEach(function (key) {
+      if (payload[key] !== "") payload[key] = num(payload[key]);
+    });
+
     return payload;
   }
 
