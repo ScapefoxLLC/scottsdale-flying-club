@@ -161,6 +161,17 @@
     if (handedOff) return;                 // second pass: let Web3Forms have it
     if (!form.checkValidity()) return;     // the browser will stop it anyway
 
+    /* captcha-guard.js normally stops an unsolved captcha before this
+       listener ever runs. This repeats the check in case that file did
+       not load: writing a row for a submission Web3Forms is about to
+       reject would leave a waiting-list entry the club never hears
+       about, which is worse than no row at all. */
+    if (typeof window.sfcCaptchaUnsolved === "function" &&
+        window.sfcCaptchaUnsolved(form)) {
+      ev.preventDefault();
+      return;
+    }
+
     ev.preventDefault();
 
     var btn = form.querySelector('button[type="submit"]');

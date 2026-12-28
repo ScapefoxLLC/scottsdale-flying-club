@@ -22,6 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <!-- Adds a row to the club's waiting-list sheet on submit. The form works
      without it: the Web3Forms email is the record, this is the convenience. -->
+<script src="js/captcha-guard.js" defer></script>
 <script src="js/waitlist.js" defer></script>
 </head>
 <body>
@@ -372,6 +373,8 @@
       <textarea id="f-comments" name="Comments" rows="4"></textarea>
     </fieldset>
 
+    <div class="h-captcha" data-captcha="true"></div>
+
     <button class="btn" type="submit">Send application</button>
 
   </form>
@@ -389,6 +392,8 @@
   <p><a href="contact.html">Contact</a> &middot; <a href="https://www.flightcircle.com/" target="_blank" rel="noopener">Member Login</a></p>
   <p>&copy; 2026 Scottsdale Flying Club. All rights reserved.</p>
 </footer>
+
+<script src="https://web3forms.com/client/script.js" async defer></script>
 
 </body>
 </html>

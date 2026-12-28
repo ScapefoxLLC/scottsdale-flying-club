@@ -268,6 +268,21 @@ h3 { font-size: 19px; margin: 28px 0 6px; }
   opacity: 0;
 }
 
+/* ---------- hCaptcha ----------
+   Web3Forms injects the widget into .h-captcha. It renders as a fixed-width
+   iframe, so it is left alone and only given room to breathe; overflow lets
+   it shrink rather than widen the form on a narrow phone. */
+.h-captcha {
+  margin: 22px 0 4px;
+  overflow-x: auto;
+}
+
+.captcha-warning {
+  margin: 8px 0 0;
+  color: #9a2a2a;
+  font-weight: 600;
+}
+
 /* ---------- Application form ----------
    Used only by apply.html. The contact form keeps the plain single-column
    look above; this one is sectioned, numbered, and puts the short numeric
