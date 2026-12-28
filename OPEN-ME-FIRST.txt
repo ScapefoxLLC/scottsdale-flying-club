@@ -32,7 +32,9 @@ system, so it will leave the site.
 NOTES
 -----
 - The contact form and the application form are both live and really do
-  send email, so please don't submit either one as a test.
+  send email, so please don't submit either one as a test. Both deliver to
+  info@scottsdaleflyingclub.org, which goes to John, Greg and Ted. Both now
+  carry an "I am human" check.
 - The Video page is deliberately empty.
 - This is a draft. Comments on wording, missing information and anything
   that reads wrong to a pilot are all welcome.
