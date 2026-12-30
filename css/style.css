@@ -415,6 +415,23 @@ h3 { font-size: 19px; margin: 28px 0 6px; }
   border: 0;
 }
 
+/* A video file hosted on the site, in the same aspect-ratio box as an embed */
+.video video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: 0;
+  background: #000;
+}
+
+.video-item { margin: 0 0 34px; }
+.video-item .video { margin: 0; }
+.video-item figcaption {
+  font-size: 13px;
+  color: var(--ink-soft);
+  padding-top: 8px;
+}
+
 /* ---------- Footer ---------- */
 
 .footer {

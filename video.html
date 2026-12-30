@@ -4,10 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Video — Scottsdale Flying Club, Phoenix Deer Valley</title>
-<!-- Kept out of search while the page is empty. When you post a video, delete this
-     noindex line, restore the description/canonical/Open Graph block the other pages
-     carry, and add video.html back to sitemap.xml. -->
-<meta name="robots" content="noindex">
+<meta name="description" content="Video from the cockpit of N414WM, the club's Piper Arrow III: flying IFR on top of a solid cloud layer over Texas.">
+<link rel="canonical" href="https://scottsdaleflyingclub.org/video.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scottsdale Flying Club">
+<meta property="og:title" content="Video — Scottsdale Flying Club">
+<meta property="og:description" content="Video from the cockpit of N414WM, the club's Piper Arrow III: flying IFR on top of a solid cloud layer over Texas.">
+<meta property="og:url" content="https://scottsdaleflyingclub.org/video.html">
+<meta property="og:image" content="https://scottsdaleflyingclub.org/videos/over-texas-poster.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="576">
+<meta property="og:image:alt" content="On top of a solid cloud layer, seen from the cockpit of the club's Arrow">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon-180.png" sizes="180x180">
@@ -40,22 +48,22 @@
 
 <main class="wrap">
 
-  <!-- YouTube or Vimeo: replace VIDEO_ID and uncomment.
-  <h2>VIDEO TITLE</h2>
-  <div class="video">
-    <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
-            title="VIDEO TITLE" allowfullscreen loading="lazy"></iframe>
-  </div>
-  -->
+  <!-- To add another video: put the .mp4 in videos/ with a poster frame of the same
+       name, then copy one figure block. For YouTube or Vimeo instead, put an
+       <iframe> inside the same <div class="video"> wrapper. -->
 
-  <!-- A video file you host yourself: put it in images/ (or a videos/ folder).
-  <h2>VIDEO TITLE</h2>
-  <video controls preload="metadata" width="100%" poster="images/gallery/poster-01.jpg">
-    <source src="videos/clip-01.mp4" type="video/mp4">
-  </video>
-  -->
-
-  <p>No videos posted yet.</p>
+  <figure class="video-item">
+    <div class="video">
+      <video controls playsinline preload="metadata"
+             poster="videos/over-texas-poster.jpg"
+             title="Flying IFR over cloud layers somewhere over Texas">
+        <source src="videos/over-texas.mp4" type="video/mp4">
+        <p>Your browser cannot play this video.
+           <a href="videos/over-texas.mp4">Download it instead</a>.</p>
+      </video>
+    </div>
+    <figcaption>Flying IFR over cloud layers somewhere over Texas.</figcaption>
+  </figure>
 
 </main>
 
